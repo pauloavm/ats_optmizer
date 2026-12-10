@@ -97,8 +97,8 @@ def gerar_pdf(texto_md):
         else:
             pdf.cell(0, 4, txt="", new_x=XPos.LMARGIN, new_y=YPos.NEXT)
 
-    # No fpdf2, output() sem argumentos retorna um bytearray, perfeito para o Streamlit
-    return pdf.output()
+    # No fpdf2, output() retorna bytearray; o Streamlit precisa de bytes
+    return bytes(pdf.output())
 
 def gerar_docx(texto_md):
     doc = docx.Document()
