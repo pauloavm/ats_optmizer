@@ -13,9 +13,6 @@ App em Streamlit que compara um currículo com a descrição de uma vaga e gera 
 
 ```bash
 pip install -r requirements.txt
-# o app também precisa do python-dotenv e do fpdf2 (que substitui o fpdf)
-pip uninstall -y fpdf
-pip install python-dotenv fpdf2
 ```
 
 Crie um arquivo `.env` na pasta do projeto (ele já está no `.gitignore`):
